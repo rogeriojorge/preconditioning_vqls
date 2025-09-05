@@ -1,4 +1,4 @@
-# Quantum VQLS Experiments for Fusion Plasma Applications
+# Quantum VQLS Experiments
 
 This repository contains a reproducible workflow for benchmarking **Variational Quantum Linear Solvers (VQLS)** against classical dense and Krylov solvers, with application to **spectral plasma models** such as SPECTRAX.  
 The experiments combine **JAX** for differentiable classical solvers and **PennyLane** for quantum circuit simulations.
